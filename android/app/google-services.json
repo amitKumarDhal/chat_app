@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873875548457",
+    "project_id": "amit-chatapp-2025",
+    "storage_bucket": "amit-chatapp-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873875548457:android:0fcbbf985061c1f6d8ef38",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw32-Bm8YayVOzZ5aqnDzuMxy-boULSA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
